@@ -8,13 +8,11 @@
 *.wdcp.microsoft.com
 *.wdcpalt.microsoft.com
 *.wd.microsoft.com
-windowsupdate.microsoft.com
 update.microsoft.com
+windowsupdate.microsoft.com
 windowsupdate.com
-download.windowsupdate.com
 download.microsoft.com
-dl.delivery.mp.microsoft.com
-catalog.update.microsoft.com
+emdl.ws.microsoft.com
 officecdn.microsoft.com
 amupdatedl.microsoft.com
 amupdatedl2.microsoft.com
